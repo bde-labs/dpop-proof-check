@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpop-proof-check"
+version = "0.1.0"
+description = "Check OAuth DPoP request transcripts offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ['oauth', 'dpop', 'security', 'http']
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Software Development :: Quality Assurance"]
+dependencies = []
+
+[project.scripts]
+dpop-proof-check = "dpop_proof_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/dpop-proof-check"
+Repository = "https://github.com/bde-labs/dpop-proof-check"
+Issues = "https://github.com/bde-labs/dpop-proof-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["dpop_proof_check*"]

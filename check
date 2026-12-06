@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -v
+clean=$(python3 -B -m dpop_proof_check --settings samples/settings.json samples/clean.jsonl)
+[[ -z "$clean" ]]
+status=0
+bad=$(python3 -B -m dpop_proof_check --settings samples/settings.json samples/bad.jsonl) || status=$?
+[[ "$status" -eq 1 && -n "$bad" ]]
+[[ -z "$(find . -name __pycache__ -print)" ]]
