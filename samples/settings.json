@@ -1,0 +1,1 @@
+{"now":1562262620,"iat_window":{"past":300,"future":300},"allowed_algs":["ES256"],"jti_scope":"per_uri","jti_ttl":300,"jti_min_bits":96,"reject_cert_members":true,"server_nonce":null,"scheme_policy":"dpop_and_bearer"}
